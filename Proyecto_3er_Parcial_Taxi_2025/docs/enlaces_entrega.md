@@ -8,4 +8,4 @@
 - [Presentación editable en PowerPoint](Presentacion_proyecto.pptx) y [PDF](Presentacion_proyecto.pdf)
 - [Carpeta exclusiva en GitHub](https://github.com/JorgeZO/BigData512/tree/main/Proyecto_3er_Parcial_Taxi_2025)
 
-Databricks y Tableau Cloud requieren una cuenta con acceso al espacio de trabajo o al sitio. Las copias del notebook y del libro Tableau se descargan desde GitHub. El libro TWBX se abre con Tableau Desktop. Para revisar el dashboard sin cuenta, abra la vista estática en PDF. Las diapositivas 6 a 9 contienen la interpretación de cada gráfica.
+Databricks y Tableau Cloud requieren una cuenta con acceso al espacio de trabajo o al sitio. Las copias del notebook y del libro Tableau se descargan desde GitHub. El libro TWBX se abre con Tableau Desktop. Para revisar el dashboard sin cuenta, abra la vista estática en PDF. Las diapositivas 6 a 9 interpretan las cuatro gráficas del dashboard. Las diapositivas 10 a 13 explican la relación entre ambas series.

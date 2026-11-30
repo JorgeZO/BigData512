@@ -28,7 +28,7 @@ El catálogo es el catálogo activo del espacio de Databricks. El esquema exclus
 
 - `notebooks/Proyecto_Taxi_Calle_2025.ipynb`: notebook principal documentado.
 - `notebooks/Proyecto_Taxi_Calle_2025.py`: copia en formato source de Databricks.
-- [Presentación editable PowerPoint](docs/Presentacion_proyecto.pptx) y [copia para consulta PDF](docs/Presentacion_proyecto.pdf), ambas de doce diapositivas.
+- [Presentación editable PowerPoint](docs/Presentacion_proyecto.pptx) y [copia para consulta PDF](docs/Presentacion_proyecto.pdf), ambas de dieciséis diapositivas. Incluyen la comparación por mes y la dispersión de viajes frente a quejas.
 - [Comprobación de la entrega](docs/Comprobacion_entrega.md), con los datos y archivos que respaldan los resultados.
 - [Controles complementarios con resultados](notebooks/Controles_Taxi_2025.ipynb) y [código fuente](notebooks/Controles_Taxi_2025.py). Muestran el inventario y el historial Delta, el perfil de nulos y la sensibilidad del máximo mensual.
 - `scripts/descargar_fuentes.py`: descarga reproducible de originales y paquete de ingesta.
