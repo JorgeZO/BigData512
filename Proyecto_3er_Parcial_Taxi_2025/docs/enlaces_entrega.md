@@ -2,6 +2,7 @@
 
 - [Notebook principal en Databricks](https://dbc-28091010-1e6d.cloud.databricks.com/editor/notebooks/2588760366772683?o=7474648812161876)
 - [Notebook descargable con resultados](../notebooks/Proyecto_Taxi_Calle_2025.ipynb)
+- [Controles complementarios en Databricks](https://dbc-28091010-1e6d.cloud.databricks.com/editor/notebooks/2988783074420712?o=7474648812161876) y [descarga con resultados](../notebooks/Controles_Taxi_2025.ipynb)
 - [Dashboard en Tableau Cloud](https://10ay.online.tableau.com/#/site/jazunigao-83632bc2c9/views/Taxi_Calle_2025/TaxiycondicionesdecalleNYC2025)
 - [Libro Tableau con datos incluidos](../tableau/Taxi_Calle_2025.twbx)
 - [Presentación editable en PowerPoint](Presentacion_proyecto.pptx) y [PDF](Presentacion_proyecto.pdf)

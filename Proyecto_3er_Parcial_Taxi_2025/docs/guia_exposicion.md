@@ -57,6 +57,10 @@ Conteo del mes dividido entre el conteo de enero de la misma serie, multiplicado
 **¿Qué hacen con los nulos y atípicos?**  
 Fechas inválidas para 2025 se separan. Las variables secundarias de taxis se marcan con banderas cuando tienen problemas o valores atípicos. No descartamos viajes con inicio válido únicamente por una distancia o tarifa extrema, porque la pregunta mide número de viajes. Los boroughs desconocidos se mantienen aparte.
 
+**¿Cambia el máximo si excluyen los viajes con banderas?**
+
+Sí. Mayo lidera entre todos los viajes con inicio válido (4,591,844). Octubre lidera entre los viajes sin ninguna de las seis banderas (2,781,260). Este subconjunto excluye, entre otros registros, viajes con campos secundarios incompletos. El tablero mide la actividad de todos los viajes con inicio válido. El notebook complementario conserva ambas series y sus porcentajes.
+
 **¿Eliminan duplicados?**  
 En 311 se deduplica el identificador único de solicitud. TLC no incluye un identificador de viaje. Por ello se cuantifican coincidencias exactas de campos y se conservan sin asumir que sean duplicados reales.
 

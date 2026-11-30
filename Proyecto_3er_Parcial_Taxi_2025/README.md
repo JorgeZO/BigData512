@@ -30,7 +30,7 @@ El catálogo es el catálogo activo del espacio de Databricks. El esquema exclus
 - `notebooks/Proyecto_Taxi_Calle_2025.py`: copia en formato source de Databricks.
 - [Presentación editable PowerPoint](docs/Presentacion_proyecto.pptx) y [copia para consulta PDF](docs/Presentacion_proyecto.pdf), ambas de doce diapositivas.
 - [Comprobación de la entrega](docs/Comprobacion_entrega.md), con los datos y archivos que respaldan los resultados.
-- [Controles complementarios](notebooks/Controles_Taxi_2025.py), para ejecutar después del notebook principal en el mismo espacio de Databricks.
+- [Controles complementarios con resultados](notebooks/Controles_Taxi_2025.ipynb) y [código fuente](notebooks/Controles_Taxi_2025.py). Muestran el inventario y el historial Delta, el perfil de nulos y la sensibilidad del máximo mensual.
 - `scripts/descargar_fuentes.py`: descarga reproducible de originales y paquete de ingesta.
 - `scripts/auditar_exportaciones.py`: comprueba la cobertura, los índices y las reconciliaciones entre los CSV exportados.
 - `data/`: exportaciones agregadas de las tablas Gold.
@@ -98,6 +98,8 @@ La ejecución completa en Databricks del 30 de noviembre de 2026 a las 04:15:25 
 | Correlación descriptiva de doce meses | 0.171 |
 
 Entre septiembre y diciembre, el índice de viajes superó 120 y el de quejas quedó debajo de 100. Queens y Brooklyn concentraron 63.1% de los reportes. El filtro temporal se probó con enero y mayo en las cuatro hojas. En mayo, Tableau mostró los índices de viajes 132.130 y quejas 136.080, conservando enero como base. El filtro Queens mostró 3,112 quejas de mayo y afectó únicamente la distribución territorial. El libro se guardó con los doce meses y todos los distritos restaurados.
+
+La prueba de sensibilidad identificó un máximo en octubre (2,781,260) al usar solo los viajes sin ninguna bandera. El indicador del dashboard incluye todos los viajes con inicio válido en 2025. En ese universo, el máximo es mayo (4,591,844).
 
 Los Parquet contienen 48,722,602 filas antes del filtro temporal; 29 inicios corresponden a otros años y quedan separados. Los conteos mensuales usan la fecha real del viaje, que puede diferir del mes indicado por el nombre del archivo. El archivo 311 se conserva como JSONL de detalle; su hash identifica esa serialización para la ingesta. Todo el análisis y las reglas de calidad se aplican en Databricks.
 

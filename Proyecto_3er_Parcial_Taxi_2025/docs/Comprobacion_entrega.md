@@ -9,6 +9,10 @@ La consigna asigna el título **Viajes de taxi y clima de incidencias**, el peri
 | Comprobación | Dónde revisarla |
 | --- | --- |
 | Notebook principal, 12 celdas de código ejecutadas con salidas | [Notebook IPython](../notebooks/Proyecto_Taxi_Calle_2025.ipynb) |
+| Controles complementarios, tres celdas ejecutadas con salidas en Databricks | [Notebook de controles](../notebooks/Controles_Taxi_2025.ipynb) |
+| Inventario de 11 tablas y versión 0 de `gold_mensual` en el historial Delta | [Inventario e historial](../notebooks/Controles_Taxi_2025.ipynb) |
+| Nulos revisados en 21 columnas de taxi y 10 de 311. Se confirmaron 29 inicios de taxi fuera de 2025 | [Perfil de Bronze](../notebooks/Controles_Taxi_2025.ipynb) |
+| Sensibilidad del máximo. Todos los viajes válidos: mayo, 4,591,844. Subconjunto sin banderas: octubre, 2,781,260 | [Prueba de sensibilidad](../notebooks/Controles_Taxi_2025.ipynb) |
 | Cobertura de 12 meses, 48,722,573 viajes y 70,330 quejas | [Resumen mensual](../data/resumen_mensual.csv), [auditor de exportaciones](../scripts/auditar_exportaciones.py) |
 | Cuatro categorías, 120 filas agregadas y CSV idéntico dentro del TWBX | [CSV del dashboard](../data/dashboard_tableau.csv), [libro Tableau](../tableau/Taxi_Calle_2025.twbx) |
 | Máximos de mayo, 4,591,844 viajes y 7,449 quejas | [Resumen mensual](../data/resumen_mensual.csv) |
