@@ -1,0 +1,68 @@
+{
+  "verificaciones": {
+    "notebook": true,
+    "datos": true,
+    "tableau": true,
+    "filtros": true,
+    "presentacion": true,
+    "github": true
+  },
+  "notebook_ejecucion": "Run all: 12 de 12 celdas de código correctas; exportación con resultados, sin salidas de error. Inicio UTC 2026-11-30 04:15:25.",
+  "versiones_entrega": "Notebook descargado de Databricks con resultados; TWBX final descargado de Tableau Cloud; presentación de 12 diapositivas y copia PDF.",
+  "github": "https://github.com/JorgeZO/BigData512/tree/main/Proyecto_3er_Parcial_Taxi_2025",
+  "tableau": "https://10ay.online.tableau.com/#/site/jazunigao-83632bc2c9/views/Taxi_Calle_2025/TaxiycondicionesdecalleNYC2025",
+  "rubrica_notebook": {
+    "Planteamiento del problema": "Portada y sección inicial con integrantes, pregunta, relevancia, periodo y cuatro objetivos.",
+    "Identificación de las fuentes de datos": "TLC Yellow Taxi y NYC311, enlaces oficiales, formatos Parquet/JSON y fechas de 2025 documentados.",
+    "Ingesta de datos": "Código de descarga y lectura; transferencia alternativa por fragmentos ante la restricción HTTPS de Free Edition. Trece originales verificados.",
+    "Arquitectura y almacenamiento": "Catálogo workspace, esquema taxi_calle_2025_jz_sm, volumen archivos y tablas Delta Bronze, Silver y Gold.",
+    "Exploración de los datos": "Esquemas, dimensiones, fechas, nulos, coincidencias exactas TLC e identificadores 311 examinados en salidas ejecutadas.",
+    "Reglas de limpieza": "Validez temporal, identificador 311, borough, límites de duración/distancia/importe/pasajeros e IQR explícitos.",
+    "Limpieza y transformación": "29 inicios TLC fuera de 2025 separados; tipos armonizados; banderas para atípicos; 132 boroughs no válidos conservados como SIN DISTRITO.",
+    "Integración de datos": "Conteos por fuente agregados antes de unirse al calendario de doce meses. Se evita la multiplicación de filas de detalle.",
+    "Procesamiento y análisis": "PySpark para transformaciones y agregados; SQL para índices de base fija y participación territorial. Consultas ejecutadas en Databricks.",
+    "Preparación de datos para Tableau": "Cuatro CSV Gold exportados, incluido dashboard_tableau.csv con 120 filas para las cuatro vistas.",
+    "Documentación del notebook": "25 celdas: 13 Markdown y 12 de código. Etapas, decisiones, comentarios, resultados y reproducción documentados.",
+    "Calidad y funcionamiento del código": "Run all completo observado en Databricks; 12 celdas con salidas, cero salidas error. Pruebas de unicidad, cobertura e integridad correctas.",
+    "Conclusiones": "Celda final genera hallazgos reales: máximos en mayo, Queens líder y correlación 0.171 sin inferencia causal."
+  },
+  "rubrica_presentacion": {
+    "Planteamiento del problema": "Diapositivas 1 y 2: portada, pregunta, relevancia y cuatro objetivos con periodo enero-diciembre de 2025.",
+    "Arquitectura de la solución Big Data": "Diapositiva 4: fuentes, volumen, Delta Bronze/Silver, Gold y Tableau con funciones y flechas de flujo.",
+    "Metodología": "Diapositivas 3 a 5: fuentes, ingesta alternativa, reglas de calidad e integración posterior a la agregación.",
+    "Presentación e interpretación de resultados": "Diapositivas 6 a 9: las cuatro gráficas usan las exportaciones reales y explican máximos, base de índices y distribución por borough.",
+    "Conclusiones": "Diapositiva 10: mayo máximo, Queens 36.9% y límites de interpretación de una correlación mensual.",
+    "Calidad de la presentación": "12 diapositivas guardadas, renderizadas y revisadas visualmente; copia PDF de 12 páginas, sin recortes ni desbordamientos."
+  },
+  "rubrica_dashboard": {
+    "Visualización 1": "Serie de viajes mensuales. Total 2025 visible: 48,722,573; mayo: 4,591,844.",
+    "Visualización 2": "Serie mensual Street Condition. Total 2025 visible: 70,330; mayo: 7,449.",
+    "Visualización 3": "Dos índices calculados en SQL con enero = 100. Mayo: viajes 132.130 y quejas 136.080; base conservada al filtrar.",
+    "Visualización 4": "Distribución por los cinco boroughs y SIN DISTRITO. Total anual 70,330; Queens 25,981; Queens en mayo 3,112.",
+    "Integración del dashboard": "Un dashboard reúne las cuatro hojas y contiene título, integrantes, fuentes y definición de distrito.",
+    "Diseño y comunicación visual": "Títulos y unidades explícitos, escalas legibles, leyenda Quejas 311/Taxis y distribución de cuatro vistas comprobadas en Tableau.",
+    "Interactividad": "Filtro temporal probado con enero y mayo en las cuatro hojas. Queens modifica únicamente la vista territorial. Año y distritos restaurados.",
+    "Cumplimiento del objetivo": "Permite comparar trayectorias mensuales de 2025 y localizar la concentración de solicitudes, con límites descriptivos explícitos."
+  },
+  "pruebas": {
+    "Run all completo, sin errores ni celdas omitidas": "Correcto. Run all 12/12 observado en Databricks y 12 celdas exportadas con resultados; cero salidas de error.",
+    "12 Parquet originales más el detalle 311 identificados en manifiesto": "Correcto. Manifiesto con 12 Parquet TLC y un JSONL de detalle 311, URL, tamaño y SHA-256.",
+    "Todos los originales reconstruidos coinciden con su SHA-256": "Correcto. Trece mensajes de reconstrucción verificada en el notebook; trece hashes locales recalculados y coincidentes.",
+    "12 meses con actividad y sin meses duplicados en Gold": "Correcto. Auditor independiente: 12 fechas mensuales distintas, de enero a diciembre de 2025, con actividad.",
+    "SUM(viajes_mensuales) = filas Silver de taxis": "Correcto. 48,722,573 viajes; 48,722,602 filas originales menos 29 inicios fuera de 2025.",
+    "SUM(quejas_mensuales) = solicitudes 311 válidas y únicas": "Correcto. 70,330 solicitudes válidas y 70,330 identificadores únicos.",
+    "SUM(quejas_por_distrito) = SUM(quejas_mensuales)": "Correcto. 72 filas mensuales por distrito suman 70,330; incluyen 132 SIN DISTRITO.",
+    "Índices de enero = 100 y valores posteriores usan esa base fija": "Correcto. Ambos índices de enero = 100; las doce fórmulas se recalcularon contra enero. Mayo visible: 132.130 y 136.080.",
+    "CSV del dashboard contiene 120 filas y cuatro categorías de visualización": "Correcto. Auditor independiente: 120 filas; categorías viajes_mensuales, quejas_mensuales, indices y quejas_distrito.",
+    "Libro Tableau abre y dibuja las cuatro vistas con los datos reales": "Correcto. Cuatro gráficas dibujadas en Tableau Cloud. TWBX descargado contiene una conexión nativa y el CSV idéntico al Gold.",
+    "Filtro temporal modifica las cuatro hojas y mantiene la base de los índices": "Correcto. Enero y mayo probados en las cuatro hojas; índices de mayo mantienen enero como denominador.",
+    "Filtro de distrito modifica solo su vista, sin alterar las series de toda la ciudad": "Correcto. Queens en mayo = 3,112; las otras tres vistas conservan los valores de toda la ciudad.",
+    "Totales visibles en Tableau coinciden con Gold para todo 2025 y un mes elegido": "Correcto. Año: 48,722,573 viajes y 70,330 quejas. Mayo: 4,591,844 y 7,449. Distribución anual suma 70,330.",
+    "Todas las diapositivas renderizadas y revisadas visualmente": "Correcto. Doce diapositivas nativas y las doce páginas PDF renderizadas; texto, tablas y gráficas legibles.",
+    "Gráficas y hallazgos de la presentación coinciden con las exportaciones": "Correcto. Totales, máximos en mayo, Queens 36.9%, índices, variaciones de diciembre y correlación 0.171 coinciden con Gold.",
+    "Repositorio remoto contiene la versión final y archivos portátiles": "Correcto. Commit b0e68dc publicado en main y referencia remota comprobada. Los 20 archivos del proyecto coinciden byte a byte con el commit; la auditoría se incorpora al cierre.",
+    "Paquete final abre y excluye originales grandes, secretos y archivos temporales": "Correcto. ZIP abierto y CRC íntegro; sus entradas coinciden byte a byte con la carpeta de entrega. Solo incluye entregables; excluye originales grandes, secretos y temporales."
+  },
+  "github_commit_principal": "b0e68dcdeb4671f6a6e50453bf0b065a1cc0156d",
+  "alcance": "Auditoría técnica de los entregables contra la rúbrica y la consigna. La evaluación y el dominio individual corresponden al docente."
+}
