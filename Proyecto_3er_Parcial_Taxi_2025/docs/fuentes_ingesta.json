@@ -1,0 +1,100 @@
+{
+  "snapshot_311": {
+    "registros": 70330,
+    "filtro": "created_date >= '2025-01-01T00:00:00' AND created_date < '2026-01-01T00:00:00' AND complaint_type = 'Street Condition'",
+    "descarga_epoch": 1796008439.338141
+  },
+  "archivos": [
+    {
+      "fuente": "TLC",
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2025-01.parquet",
+      "archivo": "taxi/yellow_tripdata_2025-01.parquet",
+      "bytes": 59158238,
+      "sha256": "9af277e4c0d3f9deb30644da822981e1e7df6af58313170fd3aa8a474485488a"
+    },
+    {
+      "fuente": "TLC",
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2025-02.parquet",
+      "archivo": "taxi/yellow_tripdata_2025-02.parquet",
+      "bytes": 60343086,
+      "sha256": "037cba555a73663f3a51a2c27816e40e3feb364769942bdf122b9da31e377bd3"
+    },
+    {
+      "fuente": "TLC",
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2025-03.parquet",
+      "archivo": "taxi/yellow_tripdata_2025-03.parquet",
+      "bytes": 69964745,
+      "sha256": "20c4b77cce457b7cfdae77c5069ca7dc91c167f876a41467f4502ab69487a186"
+    },
+    {
+      "fuente": "TLC",
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2025-04.parquet",
+      "archivo": "taxi/yellow_tripdata_2025-04.parquet",
+      "bytes": 67352824,
+      "sha256": "6f98938de9380a3f85600533816f0dc0e6d9b5b210e485d623952bac599bbe28"
+    },
+    {
+      "fuente": "TLC",
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2025-05.parquet",
+      "archivo": "taxi/yellow_tripdata_2025-05.parquet",
+      "bytes": 77837865,
+      "sha256": "7ef46bcd0fceee7f8c0bb38a532be05bceefabb512d4bb0b32a7727dd862b15c"
+    },
+    {
+      "fuente": "TLC",
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2025-06.parquet",
+      "archivo": "taxi/yellow_tripdata_2025-06.parquet",
+      "bytes": 73542954,
+      "sha256": "1bea7f5b09c744414451fa7fef09fbc5a393ffb1621c859be6ba0df23a14e1b6"
+    },
+    {
+      "fuente": "TLC",
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2025-07.parquet",
+      "archivo": "taxi/yellow_tripdata_2025-07.parquet",
+      "bytes": 66943728,
+      "sha256": "1efa6a0458dc60341f7f81dcbb5015af731f42d1a109f4e0d594dd46970fd4ef"
+    },
+    {
+      "fuente": "TLC",
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2025-08.parquet",
+      "archivo": "taxi/yellow_tripdata_2025-08.parquet",
+      "bytes": 62293743,
+      "sha256": "b982ace703e3564d92e94edae5ec93515f4f1fb07a5b95e7404c32464c1a6a89"
+    },
+    {
+      "fuente": "TLC",
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2025-09.parquet",
+      "archivo": "taxi/yellow_tripdata_2025-09.parquet",
+      "bytes": 72432945,
+      "sha256": "cd39b9901f01d1fd752d45cbaec91ee5f68c4dddf9e261e938c1dbab404644c7"
+    },
+    {
+      "fuente": "TLC",
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2025-10.parquet",
+      "archivo": "taxi/yellow_tripdata_2025-10.parquet",
+      "bytes": 75267589,
+      "sha256": "e1f63caf331bc6230d9c6f757cb88e55fdc2bddde185fb414d2c947abdc773c3"
+    },
+    {
+      "fuente": "TLC",
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2025-11.parquet",
+      "archivo": "taxi/yellow_tripdata_2025-11.parquet",
+      "bytes": 71134255,
+      "sha256": "2cf2f3127f96d4d5dea30f8afe05119cf8e4ba57bd9e60b789d3f296fc8459ab"
+    },
+    {
+      "fuente": "TLC",
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2025-12.parquet",
+      "archivo": "taxi/yellow_tripdata_2025-12.parquet",
+      "bytes": 73701327,
+      "sha256": "eaba7ff61ebb6453fc6f673fda43d621380307f869b768b124992e8486c785e1"
+    },
+    {
+      "fuente": "311",
+      "url": "https://data.cityofnewyork.us/resource/erm2-nwe9.json?%24select=unique_key%2Ccreated_date%2Cclosed_date%2Ccomplaint_type%2Cdescriptor%2Cborough%2Ccommunity_board%2Cstatus%2Clatitude%2Clongitude&%24where=created_date+%3E%3D+%272025-01-01T00%3A00%3A00%27+AND+created_date+%3C+%272026-01-01T00%3A00%3A00%27+AND+complaint_type+%3D+%27Street+Condition%27&%24limit=200000",
+      "archivo": "311/page_0001.jsonl",
+      "bytes": 21336030,
+      "sha256": "d1953a83a82e2bbf0cab86b846289438dc89aac3f11eeccfebf043159593baa2"
+    }
+  ]
+}

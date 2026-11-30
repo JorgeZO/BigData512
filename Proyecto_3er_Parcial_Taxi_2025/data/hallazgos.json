@@ -1,0 +1,33 @@
+{
+  "integrantes": [
+    "Jorge Zuñiga",
+    "Santiago Martinez"
+  ],
+  "periodo": "2025-01-01 a 2025-12-31",
+  "ejecucion_utc": "2026-11-30T04:15:25.696391+00:00",
+  "viajes_anuales": 48722573,
+  "quejas_anuales": 70330,
+  "meses_mayor_viajes": "mayo",
+  "meses_mayor_quejas": "mayo",
+  "distritos_mayor_quejas": [
+    "QUEENS"
+  ],
+  "quejas_distrito_lider": 25981,
+  "correlacion_mensual_descriptiva": 0.17097065945794257,
+  "n_meses": 12,
+  "limites_iqr": {
+    "trip_distance": {
+      "q1": 1.1,
+      "q3": 3.8,
+      "limite_inferior": -2.9499999999999997,
+      "limite_superior": 7.85
+    },
+    "duracion_min": {
+      "q1": 8.216666666666667,
+      "q3": 21.6,
+      "limite_inferior": -11.858333333333336,
+      "limite_superior": 41.675000000000004
+    }
+  },
+  "nota": "Comparación descriptiva. Las quejas no miden directamente todas las fallas de las calles. No se infiere causalidad."
+}

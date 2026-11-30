@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.part
+*.parquet
+ingesta_2025.zip
+ingesta_taxi_2025/
+ingesta_chunks/
+.DS_Store

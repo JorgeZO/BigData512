@@ -1,0 +1,4 @@
+Esta carpeta contiene exclusivamente exportaciones agregadas de las tablas Gold de Databricks.
+No guardar aquí los Parquet originales ni el paquete de ingesta.
+El archivo dashboard_tableau.csv alimenta las cuatro hojas de Tableau.
+Los conteos y los índices se calculan en Databricks antes de exportarse.

@@ -1,0 +1,36 @@
+TABLEAU — PROYECTO TAXI Y CONDICIONES DE CALLE NYC 2025
+Jorge Zuñiga y Santiago Martinez
+
+El libro utiliza dashboard_tableau.csv, exportado por el notebook de Databricks.
+La conexión contiene únicamente resultados agregados, sin registros individuales.
+
+CUATRO HOJAS
+1. Viajes mensuales: filtro visualizacion = viajes_mensuales; SUM(valor).
+2. Quejas mensuales: filtro visualizacion = quejas_mensuales; SUM(valor).
+3. Índices: filtro visualizacion = indices; SUM(valor), separado por serie.
+4. Quejas por distrito: filtro visualizacion = quejas_distrito; SUM(valor).
+
+La base de los índices es enero de 2025 = 100. Está calculada en SQL en
+Databricks y permanece fija al cambiar el intervalo visible del dashboard.
+Los viajes usan la fecha de inicio; las solicitudes 311, la de creación.
+Distrito significa borough. SIN DISTRITO conserva las solicitudes cuyo
+borough no corresponde a los cinco distritos reconocidos.
+
+El filtro temporal está aplicado a las cuatro hojas. El de distrito se
+aplica a la distribución territorial: los viajes, las quejas mensuales y
+los índices corresponden a toda la ciudad.
+
+El archivo TWBX fue descargado del libro final publicado en Tableau Cloud.
+Incluye una conexión nativa y una copia del CSV idéntica a la exportación Gold.
+Se verificaron enero y mayo: mayo tiene 4,591,844 viajes, 7,449 quejas e
+índices 132.130 y 136.080. Queens tiene 3,112 quejas en mayo.
+El libro quedó guardado con todo 2025 y todos los distritos seleccionados.
+
+PRUEBA DURANTE LA EXPOSICIÓN
+Mostrar 2025 completo, seleccionar un mes y revisar las cuatro vistas.
+Filtrar un distrito y explicar el alcance territorial de esa selección.
+Restaurar todo el año y todos los distritos antes de finalizar.
+
+Las quejas son solicitudes registradas, no una medición exhaustiva del
+estado vial. Los conteos por distrito no ajustan por población ni por
+extensión de calles. La comparación mensual no establece causalidad.

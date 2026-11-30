@@ -1,0 +1,121 @@
+mes,visualizacion,serie,distrito,valor,unidad
+2025-01-01,indices,Quejas Street Condition,TODA LA CIUDAD,100.0,enero 2025 = 100
+2025-01-01,indices,Viajes de taxi,TODA LA CIUDAD,100.0,enero 2025 = 100
+2025-02-01,indices,Quejas Street Condition,TODA LA CIUDAD,102.72195834855681,enero 2025 = 100
+2025-02-01,indices,Viajes de taxi,TODA LA CIUDAD,102.94391687005825,enero 2025 = 100
+2025-03-01,indices,Quejas Street Condition,TODA LA CIUDAD,128.51662404092073,enero 2025 = 100
+2025-03-01,indices,Viajes de taxi,TODA LA CIUDAD,119.27913343389251,enero 2025 = 100
+2025-04-01,indices,Quejas Street Condition,TODA LA CIUDAD,121.64778955060285,enero 2025 = 100
+2025-04-01,indices,Viajes de taxi,TODA LA CIUDAD,114.25325603973718,enero 2025 = 100
+2025-05-01,indices,Quejas Street Condition,TODA LA CIUDAD,136.07964925100475,enero 2025 = 100
+2025-05-01,indices,Viajes de taxi,TODA LA CIUDAD,132.13049826285078,enero 2025 = 100
+2025-06-01,indices,Quejas Street Condition,TODA LA CIUDAD,132.3164048227987,enero 2025 = 100
+2025-06-01,indices,Viajes de taxi,TODA LA CIUDAD,124.3930336777322,enero 2025 = 100
+2025-07-01,indices,Quejas Street Condition,TODA LA CIUDAD,112.13006941907199,enero 2025 = 100
+2025-07-01,indices,Viajes de taxi,TODA LA CIUDAD,112.19304944645454,enero 2025 = 100
+2025-08-01,indices,Quejas Street Condition,TODA LA CIUDAD,102.11910851297041,enero 2025 = 100
+2025-08-01,indices,Viajes de taxi,TODA LA CIUDAD,102.84429767894765,enero 2025 = 100
+2025-09-01,indices,Quejas Street Condition,TODA LA CIUDAD,98.84910485933504,enero 2025 = 100
+2025-09-01,indices,Viajes de taxi,TODA LA CIUDAD,122.32324499587654,enero 2025 = 100
+2025-10-01,indices,Quejas Street Condition,TODA LA CIUDAD,88.21702594081111,enero 2025 = 100
+2025-10-01,indices,Viajes de taxi,TODA LA CIUDAD,127.43625321345267,enero 2025 = 100
+2025-11-01,indices,Quejas Street Condition,TODA LA CIUDAD,73.96784800876873,enero 2025 = 100
+2025-11-01,indices,Viajes de taxi,TODA LA CIUDAD,120.3208762345212,enero 2025 = 100
+2025-12-01,indices,Quejas Street Condition,TODA LA CIUDAD,88.23529411764706,enero 2025 = 100
+2025-12-01,indices,Viajes de taxi,TODA LA CIUDAD,123.87646414601146,enero 2025 = 100
+2025-01-01,quejas_distrito,Quejas Street Condition,BRONX,528.0,quejas
+2025-01-01,quejas_distrito,Quejas Street Condition,BROOKLYN,1464.0,quejas
+2025-01-01,quejas_distrito,Quejas Street Condition,MANHATTAN,907.0,quejas
+2025-01-01,quejas_distrito,Quejas Street Condition,QUEENS,1903.0,quejas
+2025-01-01,quejas_distrito,Quejas Street Condition,SIN DISTRITO,8.0,quejas
+2025-01-01,quejas_distrito,Quejas Street Condition,STATEN ISLAND,664.0,quejas
+2025-02-01,quejas_distrito,Quejas Street Condition,BRONX,568.0,quejas
+2025-02-01,quejas_distrito,Quejas Street Condition,BROOKLYN,1449.0,quejas
+2025-02-01,quejas_distrito,Quejas Street Condition,MANHATTAN,897.0,quejas
+2025-02-01,quejas_distrito,Quejas Street Condition,QUEENS,1952.0,quejas
+2025-02-01,quejas_distrito,Quejas Street Condition,SIN DISTRITO,8.0,quejas
+2025-02-01,quejas_distrito,Quejas Street Condition,STATEN ISLAND,749.0,quejas
+2025-03-01,quejas_distrito,Quejas Street Condition,BRONX,732.0,quejas
+2025-03-01,quejas_distrito,Quejas Street Condition,BROOKLYN,1815.0,quejas
+2025-03-01,quejas_distrito,Quejas Street Condition,MANHATTAN,1372.0,quejas
+2025-03-01,quejas_distrito,Quejas Street Condition,QUEENS,2423.0,quejas
+2025-03-01,quejas_distrito,Quejas Street Condition,SIN DISTRITO,21.0,quejas
+2025-03-01,quejas_distrito,Quejas Street Condition,STATEN ISLAND,672.0,quejas
+2025-04-01,quejas_distrito,Quejas Street Condition,BRONX,737.0,quejas
+2025-04-01,quejas_distrito,Quejas Street Condition,BROOKLYN,1641.0,quejas
+2025-04-01,quejas_distrito,Quejas Street Condition,MANHATTAN,1200.0,quejas
+2025-04-01,quejas_distrito,Quejas Street Condition,QUEENS,2426.0,quejas
+2025-04-01,quejas_distrito,Quejas Street Condition,SIN DISTRITO,9.0,quejas
+2025-04-01,quejas_distrito,Quejas Street Condition,STATEN ISLAND,646.0,quejas
+2025-05-01,quejas_distrito,Quejas Street Condition,BRONX,686.0,quejas
+2025-05-01,quejas_distrito,Quejas Street Condition,BROOKLYN,1672.0,quejas
+2025-05-01,quejas_distrito,Quejas Street Condition,MANHATTAN,1292.0,quejas
+2025-05-01,quejas_distrito,Quejas Street Condition,QUEENS,3112.0,quejas
+2025-05-01,quejas_distrito,Quejas Street Condition,SIN DISTRITO,12.0,quejas
+2025-05-01,quejas_distrito,Quejas Street Condition,STATEN ISLAND,675.0,quejas
+2025-06-01,quejas_distrito,Quejas Street Condition,BRONX,650.0,quejas
+2025-06-01,quejas_distrito,Quejas Street Condition,BROOKLYN,2009.0,quejas
+2025-06-01,quejas_distrito,Quejas Street Condition,MANHATTAN,1244.0,quejas
+2025-06-01,quejas_distrito,Quejas Street Condition,QUEENS,2729.0,quejas
+2025-06-01,quejas_distrito,Quejas Street Condition,SIN DISTRITO,11.0,quejas
+2025-06-01,quejas_distrito,Quejas Street Condition,STATEN ISLAND,600.0,quejas
+2025-07-01,quejas_distrito,Quejas Street Condition,BRONX,686.0,quejas
+2025-07-01,quejas_distrito,Quejas Street Condition,BROOKLYN,1714.0,quejas
+2025-07-01,quejas_distrito,Quejas Street Condition,MANHATTAN,1093.0,quejas
+2025-07-01,quejas_distrito,Quejas Street Condition,QUEENS,2117.0,quejas
+2025-07-01,quejas_distrito,Quejas Street Condition,SIN DISTRITO,22.0,quejas
+2025-07-01,quejas_distrito,Quejas Street Condition,STATEN ISLAND,506.0,quejas
+2025-08-01,quejas_distrito,Quejas Street Condition,BRONX,557.0,quejas
+2025-08-01,quejas_distrito,Quejas Street Condition,BROOKLYN,1654.0,quejas
+2025-08-01,quejas_distrito,Quejas Street Condition,MANHATTAN,982.0,quejas
+2025-08-01,quejas_distrito,Quejas Street Condition,QUEENS,1968.0,quejas
+2025-08-01,quejas_distrito,Quejas Street Condition,SIN DISTRITO,5.0,quejas
+2025-08-01,quejas_distrito,Quejas Street Condition,STATEN ISLAND,424.0,quejas
+2025-09-01,quejas_distrito,Quejas Street Condition,BRONX,514.0,quejas
+2025-09-01,quejas_distrito,Quejas Street Condition,BROOKLYN,1471.0,quejas
+2025-09-01,quejas_distrito,Quejas Street Condition,MANHATTAN,939.0,quejas
+2025-09-01,quejas_distrito,Quejas Street Condition,QUEENS,2120.0,quejas
+2025-09-01,quejas_distrito,Quejas Street Condition,SIN DISTRITO,14.0,quejas
+2025-09-01,quejas_distrito,Quejas Street Condition,STATEN ISLAND,353.0,quejas
+2025-10-01,quejas_distrito,Quejas Street Condition,BRONX,444.0,quejas
+2025-10-01,quejas_distrito,Quejas Street Condition,BROOKLYN,1246.0,quejas
+2025-10-01,quejas_distrito,Quejas Street Condition,MANHATTAN,913.0,quejas
+2025-10-01,quejas_distrito,Quejas Street Condition,QUEENS,1853.0,quejas
+2025-10-01,quejas_distrito,Quejas Street Condition,SIN DISTRITO,6.0,quejas
+2025-10-01,quejas_distrito,Quejas Street Condition,STATEN ISLAND,367.0,quejas
+2025-11-01,quejas_distrito,Quejas Street Condition,BRONX,314.0,quejas
+2025-11-01,quejas_distrito,Quejas Street Condition,BROOKLYN,1033.0,quejas
+2025-11-01,quejas_distrito,Quejas Street Condition,MANHATTAN,826.0,quejas
+2025-11-01,quejas_distrito,Quejas Street Condition,QUEENS,1562.0,quejas
+2025-11-01,quejas_distrito,Quejas Street Condition,SIN DISTRITO,4.0,quejas
+2025-11-01,quejas_distrito,Quejas Street Condition,STATEN ISLAND,310.0,quejas
+2025-12-01,quejas_distrito,Quejas Street Condition,BRONX,541.0,quejas
+2025-12-01,quejas_distrito,Quejas Street Condition,BROOKLYN,1208.0,quejas
+2025-12-01,quejas_distrito,Quejas Street Condition,MANHATTAN,722.0,quejas
+2025-12-01,quejas_distrito,Quejas Street Condition,QUEENS,1816.0,quejas
+2025-12-01,quejas_distrito,Quejas Street Condition,SIN DISTRITO,12.0,quejas
+2025-12-01,quejas_distrito,Quejas Street Condition,STATEN ISLAND,531.0,quejas
+2025-01-01,quejas_mensuales,Quejas Street Condition,TODA LA CIUDAD,5474.0,quejas
+2025-02-01,quejas_mensuales,Quejas Street Condition,TODA LA CIUDAD,5623.0,quejas
+2025-03-01,quejas_mensuales,Quejas Street Condition,TODA LA CIUDAD,7035.0,quejas
+2025-04-01,quejas_mensuales,Quejas Street Condition,TODA LA CIUDAD,6659.0,quejas
+2025-05-01,quejas_mensuales,Quejas Street Condition,TODA LA CIUDAD,7449.0,quejas
+2025-06-01,quejas_mensuales,Quejas Street Condition,TODA LA CIUDAD,7243.0,quejas
+2025-07-01,quejas_mensuales,Quejas Street Condition,TODA LA CIUDAD,6138.0,quejas
+2025-08-01,quejas_mensuales,Quejas Street Condition,TODA LA CIUDAD,5590.0,quejas
+2025-09-01,quejas_mensuales,Quejas Street Condition,TODA LA CIUDAD,5411.0,quejas
+2025-10-01,quejas_mensuales,Quejas Street Condition,TODA LA CIUDAD,4829.0,quejas
+2025-11-01,quejas_mensuales,Quejas Street Condition,TODA LA CIUDAD,4049.0,quejas
+2025-12-01,quejas_mensuales,Quejas Street Condition,TODA LA CIUDAD,4830.0,quejas
+2025-01-01,viajes_mensuales,Viajes de taxi,TODA LA CIUDAD,3475234.0,viajes
+2025-02-01,viajes_mensuales,Viajes de taxi,TODA LA CIUDAD,3577542.0,viajes
+2025-03-01,viajes_mensuales,Viajes de taxi,TODA LA CIUDAD,4145229.0,viajes
+2025-04-01,viajes_mensuales,Viajes de taxi,TODA LA CIUDAD,3970568.0,viajes
+2025-05-01,viajes_mensuales,Viajes de taxi,TODA LA CIUDAD,4591844.0,viajes
+2025-06-01,viajes_mensuales,Viajes de taxi,TODA LA CIUDAD,4322949.0,viajes
+2025-07-01,viajes_mensuales,Viajes de taxi,TODA LA CIUDAD,3898971.0,viajes
+2025-08-01,viajes_mensuales,Viajes de taxi,TODA LA CIUDAD,3574080.0,viajes
+2025-09-01,viajes_mensuales,Viajes de taxi,TODA LA CIUDAD,4251019.0,viajes
+2025-10-01,viajes_mensuales,Viajes de taxi,TODA LA CIUDAD,4428708.0,viajes
+2025-11-01,viajes_mensuales,Viajes de taxi,TODA LA CIUDAD,4181432.0,viajes
+2025-12-01,viajes_mensuales,Viajes de taxi,TODA LA CIUDAD,4304997.0,viajes
