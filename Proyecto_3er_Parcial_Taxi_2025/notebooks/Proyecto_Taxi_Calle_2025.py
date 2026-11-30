@@ -402,6 +402,8 @@ display(request_silver.agg(F.count("*").alias("quejas_validas"),F.sum(F.col("fla
 # MAGIC ## 6. Procesamiento e integración con PySpark
 # MAGIC Cada fuente se agrega primero a nivel mensual. Después se integran con un calendario de los 12 meses. Se calculan variaciones contra el mes anterior e indicadores por día para distinguir meses de distinta duración.
 # MAGIC 
+# MAGIC La ventana ordenada que calcula la variación mensual opera sobre los 12 meses ya agregados. El aviso de Spark sobre una sola partición se refiere a esas 12 filas.
+# MAGIC
 # MAGIC El distrito corresponde al `borough` informado por la solicitud 311. `SIN DISTRITO` conserva registros que no se pueden asignar a los cinco boroughs y permite reconciliar el total.
 
 # COMMAND ----------

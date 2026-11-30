@@ -33,6 +33,8 @@ Mostrar las cuatro hojas integradas. Cambiar el periodo y comprobar que cambian 
 - TLC presenta una coincidencia exacta adicional: se conserva por no existir un identificador de viaje que demuestre duplicación.
 - En 311 hay 70,330 identificadores distintos y seis cierres anteriores a su creación. Los cierres inconsistentes se marcan y las solicitudes válidas se conservan.
 - Las quejas diarias de junio (241.4) superan ligeramente las de mayo (240.3), aunque mayo tiene más reportes totales. Esto ilustra el efecto de los días de cada mes.
+- Entre septiembre y diciembre, el índice de viajes superó 120 y el de quejas quedó debajo de 100.
+- Queens y Brooklyn reúnen 44,357 reportes, 63.1% del total.
 - La correlación de doce meses es 0.171; se presenta como descripción, sin inferir causalidad.
 
 ## Preguntas de defensa

@@ -1,0 +1,22 @@
+# Comprobación de la entrega
+
+Proyecto de Transporte · Tópicos de Big Data · Grupo 512 · Universidad La Salle Bajío.
+
+La consigna asigna el título **Viajes de taxi y clima de incidencias**, el periodo enero a diciembre de 2025 y dos fuentes oficiales: TLC Yellow Taxi Trip Records y NYC 311, categoría `Street Condition`. Las cuatro visualizaciones asignadas son viajes mensuales, quejas mensuales, comparación de índices y distribución de quejas por distrito. El distrito corresponde al borough de la solicitud. La pregunta asignada trata de viajes y quejas por condiciones de calle.
+
+## Evidencia disponible
+
+| Comprobación | Dónde revisarla |
+| --- | --- |
+| Notebook principal, 12 celdas de código ejecutadas con salidas | [Notebook IPython](../notebooks/Proyecto_Taxi_Calle_2025.ipynb) |
+| Cobertura de 12 meses, 48,722,573 viajes y 70,330 quejas | [Resumen mensual](../data/resumen_mensual.csv), [auditor de exportaciones](../scripts/auditar_exportaciones.py) |
+| Cuatro categorías, 120 filas agregadas y CSV idéntico dentro del TWBX | [CSV del dashboard](../data/dashboard_tableau.csv), [libro Tableau](../tableau/Taxi_Calle_2025.twbx) |
+| Máximos de mayo, 4,591,844 viajes y 7,449 quejas | [Resumen mensual](../data/resumen_mensual.csv) |
+| Índice de viajes por encima de 120 e índice de quejas por debajo de 100 entre septiembre y diciembre | [Resumen mensual](../data/resumen_mensual.csv) |
+| Queens y Brooklyn suman 44,357 reportes, 63.1% del total | [Resumen por distrito](../data/quejas_distrito_anual.csv) |
+
+La descarga en Tableau Cloud requiere iniciar sesión. El TWBX incluye los datos agregados y se descarga desde el repositorio. Las cuatro gráficas y sus resultados se pueden consultar también en la presentación PDF.
+
+El notebook concentró la variación entre meses en una ventana ordenada de 12 filas agregadas. El aviso de Spark sobre una sola partición se refiere a esa ventana. El cálculo de los índices emplea enero de 2025 como denominador fijo.
+
+`Auditoria_final.pdf` y `verificacion_entrega.json` corresponden a la versión inicial y se conservan como registro histórico. Esta página documenta la revisión del 30 de noviembre. La calificación y el dominio individual corresponden al docente.

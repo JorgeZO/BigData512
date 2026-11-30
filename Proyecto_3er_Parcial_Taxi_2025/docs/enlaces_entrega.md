@@ -1,10 +1,10 @@
 # Enlaces de entrega
 
-- Notebook principal en Databricks: https://dbc-28091010-1e6d.cloud.databricks.com/editor/notebooks/2588760366772683?o=7474648812161876
-- Carpeta del proyecto en Databricks: https://dbc-28091010-1e6d.cloud.databricks.com/browse/folders/2588760366772677?o=7474648812161876
-- Proyecto en Tableau Cloud: https://10ay.online.tableau.com/#/site/jazunigao-83632bc2c9/projects/3128596
-- Dashboard publicado: https://10ay.online.tableau.com/#/site/jazunigao-83632bc2c9/views/Taxi_Calle_2025/TaxiycondicionesdecalleNYC2025
-- Carpeta exclusiva en GitHub: https://github.com/JorgeZO/BigData512/tree/main/Proyecto_3er_Parcial_Taxi_2025
-- Presentación editable: page://page_cc4829892ec48191861a867af50e0b26
+- [Notebook principal en Databricks](https://dbc-28091010-1e6d.cloud.databricks.com/editor/notebooks/2588760366772683?o=7474648812161876)
+- [Notebook descargable con resultados](../notebooks/Proyecto_Taxi_Calle_2025.ipynb)
+- [Dashboard en Tableau Cloud](https://10ay.online.tableau.com/#/site/jazunigao-83632bc2c9/views/Taxi_Calle_2025/TaxiycondicionesdecalleNYC2025)
+- [Libro Tableau con datos incluidos](../tableau/Taxi_Calle_2025.twbx)
+- [Presentación editable en PowerPoint](Presentacion_proyecto.pptx) y [PDF](Presentacion_proyecto.pdf)
+- [Carpeta exclusiva en GitHub](https://github.com/JorgeZO/BigData512/tree/main/Proyecto_3er_Parcial_Taxi_2025)
 
-Los enlaces de Databricks y Tableau requieren acceso a la cuenta correspondiente. La presentación editable se abre en Codex; `Presentacion_proyecto.pdf` permite consultarla y exponerla desde cualquier lector PDF. El repositorio contiene el notebook con resultados, los CSV agregados, el libro Tableau empaquetado y las guías de exposición y auditoría.
+Databricks y Tableau Cloud requieren una cuenta con acceso al espacio de trabajo o al sitio. Las copias del notebook y del libro Tableau se descargan desde GitHub. El libro TWBX se abre con Tableau Desktop. Las gráficas y su interpretación también se pueden consultar en las diapositivas 6 a 9 del PDF.

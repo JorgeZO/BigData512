@@ -1,7 +1,7 @@
 # Viajes de taxi y clima de incidencias
 
 **Jorge Zuñiga y Santiago Martinez**  
-Tópicos de Big Data, tercer parcial. Nueva York, enero a diciembre de 2025.
+Universidad La Salle Bajío. Tópicos de Big Data, grupo 512, tercer parcial. Nueva York, enero a diciembre de 2025.
 
 ## Pregunta
 
@@ -28,8 +28,9 @@ El catálogo es el catálogo activo del espacio de Databricks. El esquema exclus
 
 - `notebooks/Proyecto_Taxi_Calle_2025.ipynb`: notebook principal documentado.
 - `notebooks/Proyecto_Taxi_Calle_2025.py`: copia en formato source de Databricks.
-- `docs/Presentacion_proyecto.pdf`: copia de consulta de las doce diapositivas. La versión editable está enlazada en `docs/enlaces_entrega.md`.
-- `docs/Auditoria_final.pdf`: revisión de los 28 criterios de la rúbrica, condiciones generales y pruebas funcionales.
+- [Presentación editable PowerPoint](docs/Presentacion_proyecto.pptx) y [copia para consulta PDF](docs/Presentacion_proyecto.pdf), ambas de doce diapositivas.
+- [Comprobación de la entrega](docs/Comprobacion_entrega.md), con los datos y archivos que respaldan los resultados.
+- [Controles complementarios](notebooks/Controles_Taxi_2025.py), para ejecutar después del notebook principal en el mismo espacio de Databricks.
 - `scripts/descargar_fuentes.py`: descarga reproducible de originales y paquete de ingesta.
 - `scripts/auditar_exportaciones.py`: comprueba la cobertura, los índices y las reconciliaciones entre los CSV exportados.
 - `data/`: exportaciones agregadas de las tablas Gold.
@@ -49,7 +50,7 @@ python3 scripts/descargar_fuentes.py --dest ./ingesta_taxi_2025 --workers 4
 4. Ejecutar la celda de configuración del notebook para crear el esquema y el volumen.
 5. Cargar `ingesta_2025.zip` en la raíz de `/Volumes/<catalogo>/taxi_calle_2025_jz_sm/archivos/`. Si la carga de archivos grandes falla, subir la carpeta `ingesta_chunks` completa a esa raíz. El notebook concatena sus fragmentos y exige que cada original reconstruido coincida con el SHA-256 de la fuente. También acepta la carpeta `raw` cargada directamente, con sus subcarpetas y manifiesto.
 6. Ejecutar el notebook completo. El código reconstruye o extrae y verifica los originales. La limpieza, transformación, integración, análisis y agregación ocurren en Databricks. El script local solo descarga y empaqueta el detalle original, sin generar resultados analíticos.
-7. Descargar las exportaciones de `archivos/export/tableau/`. Abrir el libro Tableau con `dashboard_tableau.csv` de esa misma ejecución.
+7. Descargar las exportaciones de `archivos/export/tableau/`. Abrir el [libro Tableau empaquetado](tableau/Taxi_Calle_2025.twbx), que contiene el CSV de la ejecución documentada. El enlace en Tableau Cloud requiere una cuenta con acceso al sitio.
 
 No se requiere instalar PySpark ni Delta en Databricks. El descargador local requiere Python 3.9+ y `curl`.
 
@@ -96,7 +97,7 @@ La ejecución completa en Databricks del 30 de noviembre de 2026 a las 04:15:25 
 | Reportes sin distrito válido | 132 |
 | Correlación descriptiva de doce meses | 0.171 |
 
-El filtro temporal se probó con enero y mayo en las cuatro hojas. En mayo, Tableau mostró los índices de viajes 132.130 y quejas 136.080, conservando enero como base. El filtro Queens mostró 3,112 quejas de mayo y afectó únicamente la distribución territorial. El libro se guardó con los doce meses y todos los distritos restaurados.
+Entre septiembre y diciembre, el índice de viajes superó 120 y el de quejas quedó debajo de 100. Queens y Brooklyn concentraron 63.1% de los reportes. El filtro temporal se probó con enero y mayo en las cuatro hojas. En mayo, Tableau mostró los índices de viajes 132.130 y quejas 136.080, conservando enero como base. El filtro Queens mostró 3,112 quejas de mayo y afectó únicamente la distribución territorial. El libro se guardó con los doce meses y todos los distritos restaurados.
 
 Los Parquet contienen 48,722,602 filas antes del filtro temporal; 29 inicios corresponden a otros años y quedan separados. Los conteos mensuales usan la fecha real del viaje, que puede diferir del mes indicado por el nombre del archivo. El archivo 311 se conserva como JSONL de detalle; su hash identifica esa serialización para la ingesta. Todo el análisis y las reglas de calidad se aplican en Databricks.
 
