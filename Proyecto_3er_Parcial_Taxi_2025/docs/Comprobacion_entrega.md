@@ -19,7 +19,7 @@ La consigna asigna el título **Viajes de taxi y clima de incidencias**, el peri
 | Índice de viajes por encima de 120 e índice de quejas por debajo de 100 entre septiembre y diciembre | [Resumen mensual](../data/resumen_mensual.csv) |
 | Queens y Brooklyn suman 44,357 reportes, 63.1% del total | [Resumen por distrito](../data/quejas_distrito_anual.csv) |
 
-La descarga en Tableau Cloud requiere iniciar sesión. El TWBX incluye los datos agregados y se descarga desde el repositorio. Las cuatro gráficas y sus resultados se pueden consultar también en la presentación PDF.
+La versión publicada abre con el año completo y sin marcas seleccionadas. La hoja de índices tiene una referencia constante en 100. Las barras presentan los distritos de mayor a menor por suma de quejas. El TWBX descargado de Tableau Cloud contiene la configuración y el CSV Gold. El [PDF del dashboard](../tableau/Dashboard_Tableau.pdf) permite revisar la vista publicada sin iniciar sesión.
 
 El notebook concentró la variación entre meses en una ventana ordenada de 12 filas agregadas. El aviso de Spark sobre una sola partición se refiere a esa ventana. El cálculo de los índices emplea enero de 2025 como denominador fijo.
 

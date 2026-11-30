@@ -24,7 +24,10 @@ El archivo TWBX fue descargado del libro final publicado en Tableau Cloud.
 Incluye una conexión nativa y una copia del CSV idéntica a la exportación Gold.
 Se verificaron enero y mayo: mayo tiene 4,591,844 viajes, 7,449 quejas e
 índices 132.130 y 136.080. Queens tiene 3,112 quejas en mayo.
-El libro quedó guardado con todo 2025 y todos los distritos seleccionados.
+El libro quedó guardado con todo 2025, todos los distritos y sin marcas
+seleccionadas. Los distritos se ordenan por suma de quejas, de mayor a menor.
+La hoja de índices incluye una referencia constante en 100.
+Dashboard_Tableau.pdf muestra la misma vista para consulta sin iniciar sesión.
 
 PRUEBA DURANTE LA EXPOSICIÓN
 Mostrar 2025 completo, seleccionar un mes y revisar las cuatro vistas.

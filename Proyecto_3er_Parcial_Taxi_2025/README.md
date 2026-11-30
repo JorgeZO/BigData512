@@ -34,7 +34,7 @@ El catálogo es el catálogo activo del espacio de Databricks. El esquema exclus
 - `scripts/descargar_fuentes.py`: descarga reproducible de originales y paquete de ingesta.
 - `scripts/auditar_exportaciones.py`: comprueba la cobertura, los índices y las reconciliaciones entre los CSV exportados.
 - `data/`: exportaciones agregadas de las tablas Gold.
-- `tableau/`: libro Tableau y documentación de sus cuatro hojas.
+- [Libro Tableau](tableau/Taxi_Calle_2025.twbx) y [vista estática en PDF](tableau/Dashboard_Tableau.pdf) para revisión sin cuenta.
 - `docs/`: guía de exposición, criterios de calidad y enlaces de entrega.
 
 ## Reproducción en Databricks
@@ -76,7 +76,7 @@ python3 scripts/auditar_exportaciones.py
 3. Comparación de índices con enero de 2025 = 100.
 4. Distribución de quejas por distrito durante el periodo elegido.
 
-El filtro temporal aplica a las cuatro vistas. El filtro de distrito corresponde únicamente a la distribución de quejas. Los índices mantienen la base fija de enero aunque el usuario cambie el periodo visible.
+El filtro temporal aplica a las cuatro vistas. El filtro de distrito corresponde únicamente a la distribución de quejas. Los índices mantienen la base fija de enero aunque el usuario cambie el periodo visible. La línea horizontal marca 100. Las barras se ordenan por cantidad de quejas en el periodo seleccionado.
 
 ## Interpretación
 
