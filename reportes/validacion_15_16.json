@@ -1,0 +1,24 @@
+{
+  "ejecutado_utc": "2026-12-02T05:14:30.599322+00:00",
+  "python": "3.12.16",
+  "versiones": {
+    "pandas": "2.2.3",
+    "numpy": "2.1.3",
+    "scikit-learn": "1.6.1",
+    "matplotlib": "3.10.0"
+  },
+  "practicas": [
+    {
+      "notebook": "U3_1_modelos_ml/notebooks/U3_3_series_red_neuronal.ipynb",
+      "resultado": "correcto",
+      "segundos": 30.72,
+      "celdas_codigo": 7
+    },
+    {
+      "notebook": "U3_1_modelos_ml/notebooks/U4_4_correlacion_Pearson.ipynb",
+      "resultado": "correcto",
+      "segundos": 1.8,
+      "celdas_codigo": 5
+    }
+  ]
+}

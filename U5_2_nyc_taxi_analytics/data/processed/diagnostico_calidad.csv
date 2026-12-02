@@ -1,0 +1,2 @@
+originales,nulos_tpep_pickup_datetime,nulos_tpep_dropoff_datetime,nulos_PULocationID,nulos_DOLocationID,nulos_trip_distance,nulos_fare_amount,nulos_passenger_count,distancia_no_positiva,duracion_no_positiva,tarifa_negativa,distancia_mayor_100,duracion_mayor_240,filas_coincidentes_adicionales
+11198026,0,0,0,0,0,0,2263749,294386,29495,535497,548,3961,0

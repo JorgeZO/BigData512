@@ -1,0 +1,29 @@
+{
+  "motor_independiente": "DuckDB 1.4.3",
+  "originales": 11198026,
+  "validos_movilidad": 10876240,
+  "rechazados_movilidad": 321786,
+  "validos_tarifas_positivas": 10385969,
+  "dias": 90,
+  "conteos_archivo": {
+    "yellow_tripdata_2025-01.parquet": 3475226,
+    "yellow_tripdata_2025-02.parquet": 3577543,
+    "yellow_tripdata_2025-03.parquet": 4145257
+  },
+  "mensual": [
+    [
+      "2025-01",
+      3382982
+    ],
+    [
+      "2025-02",
+      3473273
+    ],
+    [
+      "2025-03",
+      4019985
+    ]
+  ],
+  "alcance": "Parquet completos; duración entre timestamps interpretados en America/New_York. Solo contraste, el notebook se ejecuta en Databricks.",
+  "resultado_contraste": "Coincide con Databricks en todos los conteos comprobados."
+}

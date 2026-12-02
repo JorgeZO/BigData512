@@ -1,0 +1,7 @@
+*.parquet
+*.part
+.spark-tmp/
+.runtime-local.json
+metastore_db/
+spark-warehouse/
+derby.log

@@ -1,0 +1,45 @@
+{
+  "estudiante": "Jorge Adalberto Zuñiga Oliva",
+  "ejecutado_utc": "2026-12-02T05:27:49.328691+00:00",
+  "spark": "4.2.0",
+  "entorno": "Databricks Free Edition, Unity Catalog y tablas Delta",
+  "esquema": "workspace.u5_2_jorgezo",
+  "originales": 11198026,
+  "validos_movilidad": 10876240,
+  "rechazados_movilidad": 321786,
+  "validos_tarifas_positivas": 10385969,
+  "dias": 90,
+  "combinaciones_dia_hora": 168,
+  "faltantes_geografia": {
+    "origen": 0,
+    "destino": 0
+  },
+  "conteos_archivo": [
+    {
+      "archivo": "yellow_tripdata_2025-01.parquet",
+      "filas": 3475226,
+      "columnas": 20
+    },
+    {
+      "archivo": "yellow_tripdata_2025-02.parquet",
+      "filas": 3577543,
+      "columnas": 20
+    },
+    {
+      "archivo": "yellow_tripdata_2025-03.parquet",
+      "filas": 4145257,
+      "columnas": 20
+    }
+  ],
+  "comprobaciones": {
+    "hashes_originales": true,
+    "unicidad_zonas": true,
+    "reconciliacion_limpieza": true,
+    "join_sin_multiplicar": true,
+    "reconciliacion_diaria": true,
+    "reconciliacion_horaria": true,
+    "reconciliacion_zonas": true,
+    "calendario_90_dias": true,
+    "denominadores_semanales": true
+  }
+}

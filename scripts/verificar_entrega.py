@@ -43,7 +43,7 @@ def main():
     for archivo in RAIZ.rglob("*.py"):
         if ".venv" not in archivo.parts: ast.parse(archivo.read_text(), filename=str(archivo))
     if errores: raise SystemExit("\n".join(errores))
-    print(f"Entrega verificada: {len(PRACTICAS)} notebooks, {celdas_ejecutadas} celdas ejecutadas, fuentes íntegras y 28 reportes HTML/PDF.")
+    print(f"Entrega verificada: {len(PRACTICAS)} notebooks, {celdas_ejecutadas} celdas ejecutadas, fuentes íntegras y {2*len(PRACTICAS)} reportes HTML/PDF.")
 
 
 if __name__ == "__main__": main()

@@ -1,0 +1,545 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20263.26.1123.1759                               -->
+<workbook locale='es_ES' original-version='18.1' source-build='2026.3.4 (20263.26.1123.1759)' version='18.1' xml:base='https://10ay.online.tableau.com'>
+  <document-format-change-manifest>
+    <AnimationOnByDefault />
+    <ExplainData_AuthorControls />
+    <IntuitiveSorting />
+    <IntuitiveSorting_SP2 />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <WindowsPersistSimpleIdentifiers />
+    <WorksheetBackgroundTransparency />
+  </document-format-change-manifest>
+  <repository-location id='U5_2_NYC_Taxi_JorgeZO' path='/t/jazunigao-83632bc2c9/workbooks' revision='1.1' site='jazunigao-83632bc2c9' />
+  <datasources>
+    <datasource caption='U5.2 · Agregados Databricks · enero-marzo 2025' inline='true' name='federated.1v0ltq213iffv00zx8fjx03vms4a' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='dashboard_tableau' name='textscan.0d7waps19t4j9211b9rf51onbw3q'>
+            <connection class='textscan' directory='Data' filename='dashboard_tableau.csv' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.0d7waps19t4j9211b9rf51onbw3q' name='dashboard_tableau.csv' table='[dashboard_tableau#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='date' name='fecha' ordinal='0' />
+            <column datatype='string' name='vista' ordinal='1' />
+            <column datatype='string' name='dia' ordinal='2' />
+            <column datatype='string' name='zona' ordinal='3' />
+            <column datatype='real' name='valor' ordinal='4' />
+            <column datatype='string' name='unidad' ordinal='5' />
+            <column datatype='string' name='hora' ordinal='6' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[dashboard_tableau.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>fecha</remote-name>
+            <remote-type>133</remote-type>
+            <local-name>[fecha]</local-name>
+            <parent-name>[dashboard_tableau.csv]</parent-name>
+            <remote-alias>fecha</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[dashboard_tableau.csv_2A05886689BA455B94BF093017F779AA]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>vista</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[vista]</local-name>
+            <parent-name>[dashboard_tableau.csv]</parent-name>
+            <remote-alias>vista</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[dashboard_tableau.csv_2A05886689BA455B94BF093017F779AA]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>dia</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[dia]</local-name>
+            <parent-name>[dashboard_tableau.csv]</parent-name>
+            <remote-alias>dia</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[dashboard_tableau.csv_2A05886689BA455B94BF093017F779AA]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>zona</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[zona]</local-name>
+            <parent-name>[dashboard_tableau.csv]</parent-name>
+            <remote-alias>zona</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[dashboard_tableau.csv_2A05886689BA455B94BF093017F779AA]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>valor</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[valor]</local-name>
+            <parent-name>[dashboard_tableau.csv]</parent-name>
+            <remote-alias>valor</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[dashboard_tableau.csv_2A05886689BA455B94BF093017F779AA]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>unidad</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[unidad]</local-name>
+            <parent-name>[dashboard_tableau.csv]</parent-name>
+            <remote-alias>unidad</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[dashboard_tableau.csv_2A05886689BA455B94BF093017F779AA]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>hora</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[hora]</local-name>
+            <parent-name>[dashboard_tableau.csv]</parent-name>
+            <remote-alias>hora</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[dashboard_tableau.csv_2A05886689BA455B94BF093017F779AA]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='dashboard_tableau.csv' datatype='table' name='[__tableau_internal_object_id__].[dashboard_tableau.csv_2A05886689BA455B94BF093017F779AA]' role='measure' type='quantitative' />
+      <column caption='Zona de origen' datatype='string' name='[zona]' role='dimension' type='nominal' />
+      <column caption='Fecha de inicio' datatype='date' name='[fecha]' role='dimension' type='ordinal' />
+      <column caption='Día de la semana' datatype='string' name='[dia]' role='dimension' type='nominal'>
+        <aliases>
+          <alias key='&quot;Quejas Street Condition&quot;' value='Quejas 311' />
+          <alias key='&quot;Viajes de taxi&quot;' value='Taxis' />
+        </aliases>
+      </column>
+      <column caption='Unidad' datatype='string' name='[unidad]' role='dimension' type='nominal' />
+      <column caption='Valor de la vista' datatype='real' name='[valor]' role='measure' type='quantitative' />
+      <column caption='Vista' datatype='string' name='[vista]' role='dimension' type='nominal' />
+      <column caption='Hora de Nueva York' datatype='string' name='[hora]' role='dimension' type='ordinal' />
+      <column caption='Viajes/día' datatype='real' name='[ViajesDiarios]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='[valor]' />
+      </column>
+      <column caption='Promedio de viajes/día' datatype='real' name='[PromedioSemana]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='[valor]' />
+      </column>
+      <column caption='Promedio de viajes/día en esa hora' datatype='real' name='[PromedioHora]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='[valor]' />
+      </column>
+      <column caption='Viajes del trimestre' datatype='real' name='[ViajesZona]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='[valor]' />
+      </column>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-aliased-fields='true' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;Estados Unidos&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='dashboard_tableau.csv' id='dashboard_tableau.csv_2A05886689BA455B94BF093017F779AA'>
+            <properties context=''>
+              <relation connection='textscan.0d7waps19t4j9211b9rf51onbw3q' name='dashboard_tableau.csv' table='[dashboard_tableau#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+                  <column datatype='date' name='fecha' ordinal='0' />
+                  <column datatype='string' name='vista' ordinal='1' />
+                  <column datatype='string' name='dia' ordinal='2' />
+                  <column datatype='string' name='zona' ordinal='3' />
+                  <column datatype='real' name='valor' ordinal='4' />
+                  <column datatype='string' name='unidad' ordinal='5' />
+                  <column datatype='string' name='hora' ordinal='6' />
+                </columns>
+              </relation>
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='1. Evolución diaria'>
+      <repository-location id='1_Evolucindiaria' path='/t/jazunigao-83632bc2c9/workbooks/U5_2_NYC_Taxi_JorgeZO' revision='' site='jazunigao-83632bc2c9' />
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontname='Arial' fontsize='14'>Evolución diaria · viajes válidos</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='U5.2 · Agregados Databricks · enero-marzo 2025' name='federated.1v0ltq213iffv00zx8fjx03vms4a' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1v0ltq213iffv00zx8fjx03vms4a'>
+            <column caption='Fecha de inicio' datatype='date' name='[fecha]' role='dimension' type='ordinal' />
+            <column caption='Vista' datatype='string' name='[vista]' role='dimension' type='nominal' />
+            <column caption='Día de la semana' datatype='string' name='[dia]' role='dimension' type='nominal' />
+            <column caption='Zona de origen' datatype='string' name='[zona]' role='dimension' type='nominal' />
+            <column caption='Valor de la vista' datatype='real' name='[valor]' role='measure' type='quantitative' />
+            <column caption='Unidad' datatype='string' name='[unidad]' role='dimension' type='nominal' />
+            <column caption='Hora de Nueva York' datatype='string' name='[hora]' role='dimension' type='ordinal' />
+            <column caption='Viajes/día' datatype='real' name='[ViajesDiarios]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='[valor]' />
+            </column>
+            <column-instance column='[fecha]' derivation='None' name='[none:fecha:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[vista]' derivation='None' name='[none:vista:nk]' pivot='key' type='nominal' />
+            <column-instance column='[dia]' derivation='None' name='[none:dia:nk]' pivot='key' type='nominal' />
+            <column-instance column='[zona]' derivation='None' name='[none:zona:nk]' pivot='key' type='nominal' />
+            <column-instance column='[valor]' derivation='None' name='[none:valor:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[unidad]' derivation='None' name='[none:unidad:nk]' pivot='key' type='nominal' />
+            <column-instance column='[hora]' derivation='None' name='[none:hora:nk]' pivot='key' type='nominal' />
+            <column-instance column='[ViajesDiarios]' derivation='Sum' name='[sum:ViajesDiarios:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1v0ltq213iffv00zx8fjx03vms4a].[none:vista:nk]'>
+            <groupfilter function='union'>
+              <groupfilter function='member' level='[none:vista:nk]' member='&quot;diaria&quot;' />
+            </groupfilter>
+          </filter>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='font-family' value='Arial' />
+            <format attr='font-size' value='10' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Line' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='color' value='#146c94' />
+                <format attr='size' value='0.8' />
+                <format attr='mark-labels-show' value='false' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1v0ltq213iffv00zx8fjx03vms4a].[sum:ViajesDiarios:qk]</rows>
+        <cols>[federated.1v0ltq213iffv00zx8fjx03vms4a].[none:fecha:qk]</cols>
+      </table>
+      <simple-id uuid='{48780499-70D1-4434-9B92-43B6D6766AB0}' />
+    </worksheet>
+    <worksheet name='2. Demanda semanal'>
+      <repository-location id='2_Demandasemanal' path='/t/jazunigao-83632bc2c9/workbooks/U5_2_NYC_Taxi_JorgeZO' revision='' site='jazunigao-83632bc2c9' />
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontname='Arial' fontsize='14'>Demanda media por día de la semana</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='U5.2 · Agregados Databricks · enero-marzo 2025' name='federated.1v0ltq213iffv00zx8fjx03vms4a' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1v0ltq213iffv00zx8fjx03vms4a'>
+            <column caption='Fecha de inicio' datatype='date' name='[fecha]' role='dimension' type='ordinal' />
+            <column caption='Vista' datatype='string' name='[vista]' role='dimension' type='nominal' />
+            <column caption='Día de la semana' datatype='string' name='[dia]' role='dimension' type='nominal' />
+            <column caption='Zona de origen' datatype='string' name='[zona]' role='dimension' type='nominal' />
+            <column caption='Valor de la vista' datatype='real' name='[valor]' role='measure' type='quantitative' />
+            <column caption='Unidad' datatype='string' name='[unidad]' role='dimension' type='nominal' />
+            <column caption='Hora de Nueva York' datatype='string' name='[hora]' role='dimension' type='ordinal' />
+            <column caption='Promedio de viajes/día' datatype='real' name='[PromedioSemana]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='[valor]' />
+            </column>
+            <column-instance column='[fecha]' derivation='None' name='[none:fecha:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[vista]' derivation='None' name='[none:vista:nk]' pivot='key' type='nominal' />
+            <column-instance column='[dia]' derivation='None' name='[none:dia:nk]' pivot='key' type='nominal' />
+            <column-instance column='[zona]' derivation='None' name='[none:zona:nk]' pivot='key' type='nominal' />
+            <column-instance column='[valor]' derivation='None' name='[none:valor:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[unidad]' derivation='None' name='[none:unidad:nk]' pivot='key' type='nominal' />
+            <column-instance column='[hora]' derivation='None' name='[none:hora:nk]' pivot='key' type='nominal' />
+            <column-instance column='[PromedioSemana]' derivation='Sum' name='[sum:PromedioSemana:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1v0ltq213iffv00zx8fjx03vms4a].[none:vista:nk]'>
+            <groupfilter function='union'>
+              <groupfilter function='member' level='[none:vista:nk]' member='&quot;semanal&quot;' />
+            </groupfilter>
+          </filter>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='font-family' value='Arial' />
+            <format attr='font-size' value='10' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='color' value='#146c94' />
+                <format attr='size' value='0.8' />
+                <format attr='mark-labels-show' value='false' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1v0ltq213iffv00zx8fjx03vms4a].[sum:PromedioSemana:qk]</rows>
+        <cols>[federated.1v0ltq213iffv00zx8fjx03vms4a].[none:dia:nk]</cols>
+      </table>
+      <simple-id uuid='{CEA6CD1F-A02E-4E97-82E2-6DC59082ABD8}' />
+    </worksheet>
+    <worksheet name='3. Mapa de calor'>
+      <repository-location id='3_Mapadecalor' path='/t/jazunigao-83632bc2c9/workbooks/U5_2_NYC_Taxi_JorgeZO' revision='' site='jazunigao-83632bc2c9' />
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontname='Arial' fontsize='14'>Promedio por día y hora · Nueva York</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='U5.2 · Agregados Databricks · enero-marzo 2025' name='federated.1v0ltq213iffv00zx8fjx03vms4a' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1v0ltq213iffv00zx8fjx03vms4a'>
+            <column caption='Fecha de inicio' datatype='date' name='[fecha]' role='dimension' type='ordinal' />
+            <column caption='Vista' datatype='string' name='[vista]' role='dimension' type='nominal' />
+            <column caption='Día de la semana' datatype='string' name='[dia]' role='dimension' type='nominal' />
+            <column caption='Zona de origen' datatype='string' name='[zona]' role='dimension' type='nominal' />
+            <column caption='Valor de la vista' datatype='real' name='[valor]' role='measure' type='quantitative' />
+            <column caption='Unidad' datatype='string' name='[unidad]' role='dimension' type='nominal' />
+            <column caption='Hora de Nueva York' datatype='string' name='[hora]' role='dimension' type='ordinal' />
+            <column caption='Promedio de viajes/día en esa hora' datatype='real' name='[PromedioHora]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='[valor]' />
+            </column>
+            <column-instance column='[fecha]' derivation='None' name='[none:fecha:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[vista]' derivation='None' name='[none:vista:nk]' pivot='key' type='nominal' />
+            <column-instance column='[dia]' derivation='None' name='[none:dia:nk]' pivot='key' type='nominal' />
+            <column-instance column='[zona]' derivation='None' name='[none:zona:nk]' pivot='key' type='nominal' />
+            <column-instance column='[valor]' derivation='None' name='[none:valor:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[unidad]' derivation='None' name='[none:unidad:nk]' pivot='key' type='nominal' />
+            <column-instance column='[hora]' derivation='None' name='[none:hora:nk]' pivot='key' type='nominal' />
+            <column-instance column='[PromedioHora]' derivation='Sum' name='[sum:PromedioHora:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1v0ltq213iffv00zx8fjx03vms4a].[none:vista:nk]'>
+            <groupfilter function='union'>
+              <groupfilter function='member' level='[none:vista:nk]' member='&quot;horaria&quot;' />
+            </groupfilter>
+          </filter>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='font-family' value='Arial' />
+            <format attr='font-size' value='10' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Square' />
+            <encodings>
+              <color column='[federated.1v0ltq213iffv00zx8fjx03vms4a].[sum:PromedioHora:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='color' value='#146c94' />
+                <format attr='size' value='0.8' />
+                <format attr='mark-labels-show' value='false' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1v0ltq213iffv00zx8fjx03vms4a].[none:dia:nk]</rows>
+        <cols>[federated.1v0ltq213iffv00zx8fjx03vms4a].[none:hora:nk]</cols>
+      </table>
+      <simple-id uuid='{07F6BB21-8126-42FA-8C0E-2CE795C8988F}' />
+    </worksheet>
+    <worksheet name='4. Top 10 zonas'>
+      <repository-location id='4_Top10zonas' path='/t/jazunigao-83632bc2c9/workbooks/U5_2_NYC_Taxi_JorgeZO' revision='' site='jazunigao-83632bc2c9' />
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontname='Arial' fontsize='14'>Top 10 zonas de origen · trimestre</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='U5.2 · Agregados Databricks · enero-marzo 2025' name='federated.1v0ltq213iffv00zx8fjx03vms4a' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1v0ltq213iffv00zx8fjx03vms4a'>
+            <column caption='Fecha de inicio' datatype='date' name='[fecha]' role='dimension' type='ordinal' />
+            <column caption='Vista' datatype='string' name='[vista]' role='dimension' type='nominal' />
+            <column caption='Día de la semana' datatype='string' name='[dia]' role='dimension' type='nominal' />
+            <column caption='Zona de origen' datatype='string' name='[zona]' role='dimension' type='nominal' />
+            <column caption='Valor de la vista' datatype='real' name='[valor]' role='measure' type='quantitative' />
+            <column caption='Unidad' datatype='string' name='[unidad]' role='dimension' type='nominal' />
+            <column caption='Hora de Nueva York' datatype='string' name='[hora]' role='dimension' type='ordinal' />
+            <column caption='Viajes del trimestre' datatype='real' name='[ViajesZona]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='[valor]' />
+            </column>
+            <column-instance column='[fecha]' derivation='None' name='[none:fecha:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[vista]' derivation='None' name='[none:vista:nk]' pivot='key' type='nominal' />
+            <column-instance column='[dia]' derivation='None' name='[none:dia:nk]' pivot='key' type='nominal' />
+            <column-instance column='[zona]' derivation='None' name='[none:zona:nk]' pivot='key' type='nominal' />
+            <column-instance column='[valor]' derivation='None' name='[none:valor:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[unidad]' derivation='None' name='[none:unidad:nk]' pivot='key' type='nominal' />
+            <column-instance column='[hora]' derivation='None' name='[none:hora:nk]' pivot='key' type='nominal' />
+            <column-instance column='[ViajesZona]' derivation='Sum' name='[sum:ViajesZona:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1v0ltq213iffv00zx8fjx03vms4a].[none:vista:nk]'>
+            <groupfilter function='union'>
+              <groupfilter function='member' level='[none:vista:nk]' member='&quot;zonas&quot;' />
+            </groupfilter>
+          </filter>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='font-family' value='Arial' />
+            <format attr='font-size' value='10' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='color' value='#dc7827' />
+                <format attr='size' value='0.8' />
+                <format attr='mark-labels-show' value='false' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1v0ltq213iffv00zx8fjx03vms4a].[none:zona:nk]</rows>
+        <cols>[federated.1v0ltq213iffv00zx8fjx03vms4a].[sum:ViajesZona:qk]</cols>
+      </table>
+      <simple-id uuid='{B3E906AA-9F1C-4349-A289-B63AA29724FF}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard name='U5.2 NYC Taxi Analytics · JorgeZO'>
+      <repository-location id='U5_2NYCTaxiAnalyticsJorgeZO' path='/t/jazunigao-83632bc2c9/workbooks/U5_2_NYC_Taxi_JorgeZO' revision='' site='jazunigao-83632bc2c9' />
+      <style />
+      <size maxheight='1200' maxwidth='1440' minheight='1200' minwidth='1440' />
+      <zones is-pixels='true'>
+        <zone h='52' id='1' type-v2='text' w='1380' x='24' y='14'>
+          <formatted-text>
+            <run fontcolor='#163e55' fontname='Arial' fontsize='27'>NYC Taxi Analytics · primer trimestre de 2025</run>
+          </formatted-text>
+        </zone>
+        <zone h='32' id='2' type-v2='text' w='1370' x='26' y='74'>
+          <formatted-text>
+            <run fontcolor='#163e55' fontname='Arial' fontsize='16'>Jorge Adalberto Zuñiga Oliva · Matrícula 82005 · Grupo 512</run>
+          </formatted-text>
+        </zone>
+        <zone h='30' id='3' type-v2='text' w='1370' x='26' y='112'>
+          <formatted-text>
+            <run fontcolor='#163e55' fontname='Arial' fontsize='13'>Taxis amarillos · viajes con inicio en enero-marzo, distancia y duración positivas</run>
+          </formatted-text>
+        </zone>
+        <zone h='300' id='4' name='1. Evolución diaria' show-title='true' w='1390' x='25' y='158' />
+        <zone h='285' id='5' name='2. Demanda semanal' show-title='true' w='665' x='25' y='485' />
+        <zone h='270' id='6' name='3. Mapa de calor' show-title='true' w='1390' x='25' y='795' />
+        <zone h='285' id='7' name='4. Top 10 zonas' show-title='true' w='700' x='715' y='485' />
+        <zone h='60' id='10' name='3. Mapa de calor' param='[federated.1v0ltq213iffv00zx8fjx03vms4a].[sum:PromedioHora:qk]' type-v2='color' w='380' x='1030' y='1072' />
+        <zone h='24' id='8' type-v2='text' w='1370' x='26' y='1142'>
+          <formatted-text>
+            <run fontcolor='#163e55' fontname='Arial' fontsize='12'>Fuente: NYC TLC. Agregados calculados con PySpark y Spark SQL en Databricks.</run>
+          </formatted-text>
+        </zone>
+        <zone h='24' id='9' type-v2='text' w='1370' x='26' y='1170'>
+          <formatted-text>
+            <run fontcolor='#163e55' fontname='Arial' fontsize='11'>Semana y mapa de calor: promedio por ocurrencia (12 martes y 13 de cada otro día). Ranking fijo del trimestre.</run>
+          </formatted-text>
+        </zone>
+      </zones>
+      <simple-id uuid='{2C21C56C-453C-4994-BE9B-E49608B03FF2}' />
+    </dashboard>
+  </dashboards>
+  <windows>
+    <window class='dashboard' maximized='true' name='U5.2 NYC Taxi Analytics · JorgeZO'>
+      <viewpoints>
+        <viewpoint name='1. Evolución diaria'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='2. Demanda semanal'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='3. Mapa de calor'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='4. Top 10 zonas'>
+          <zoom type='entire-view' />
+        </viewpoint>
+      </viewpoints>
+      <active id='4' />
+    </window>
+  </windows>
+  <explain-data enabled-for-viewer='false' extreme-values-enabled-for-all='false'>
+    <explanation-types>
+      <explanation-type enabled='false' type='number-of-records' />
+    </explanation-types>
+  </explain-data>
+</workbook>

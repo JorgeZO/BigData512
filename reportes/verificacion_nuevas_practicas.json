@@ -1,0 +1,29 @@
+{
+  "verificado_utc": "2026-12-02T05:45:29.799446+00:00",
+  "resultado": "correcto",
+  "notebooks": [
+    {
+      "notebook": "U3_1_modelos_ml/notebooks/U3_3_series_red_neuronal.ipynb",
+      "celdas_ejecutadas": 7,
+      "errores": 0,
+      "sha256": "3b16af3ab35fa996ec4772653541ad3e42f202fcdea49f836c04cbee12c5d062"
+    },
+    {
+      "notebook": "U3_1_modelos_ml/notebooks/U4_4_correlacion_Pearson.ipynb",
+      "celdas_ejecutadas": 5,
+      "errores": 0,
+      "sha256": "7921ee59d5e51115f9aca3cbae514d6d2ce4137e353c23877a005e8cb6529986"
+    },
+    {
+      "notebook": "U5_2_nyc_taxi_analytics/notebooks/U5_2_NYC_Taxi_Analytics_Practica_Integradora.ipynb",
+      "celdas_ejecutadas": 11,
+      "errores": 0,
+      "sha256": "4e8c660eec5f8b3a2456cb054473a51a97e18de9a342a116d2582d165ffba9ae"
+    }
+  ],
+  "pearson_parejas": 21,
+  "csv_tableau_identico": true,
+  "tableau_hojas": 4,
+  "tableau_dashboard": 1,
+  "contraste_independiente": "coincide"
+}

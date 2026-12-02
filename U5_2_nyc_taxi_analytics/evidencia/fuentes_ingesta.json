@@ -1,0 +1,34 @@
+[
+  {
+    "fuente": "TLC",
+    "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2025-01.parquet",
+    "archivo": "taxi/yellow_tripdata_2025-01.parquet",
+    "bytes": 59158238,
+    "sha256": "9af277e4c0d3f9deb30644da822981e1e7df6af58313170fd3aa8a474485488a",
+    "ruta_ejecucion": "/Volumes/workspace/taxi_calle_2025_jz_sm/archivos/raw/taxi/yellow_tripdata_2025-01.parquet"
+  },
+  {
+    "fuente": "TLC",
+    "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2025-02.parquet",
+    "archivo": "taxi/yellow_tripdata_2025-02.parquet",
+    "bytes": 60343086,
+    "sha256": "037cba555a73663f3a51a2c27816e40e3feb364769942bdf122b9da31e377bd3",
+    "ruta_ejecucion": "/Volumes/workspace/taxi_calle_2025_jz_sm/archivos/raw/taxi/yellow_tripdata_2025-02.parquet"
+  },
+  {
+    "fuente": "TLC",
+    "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2025-03.parquet",
+    "archivo": "taxi/yellow_tripdata_2025-03.parquet",
+    "bytes": 69964745,
+    "sha256": "20c4b77cce457b7cfdae77c5069ca7dc91c167f876a41467f4502ab69487a186",
+    "ruta_ejecucion": "/Volumes/workspace/taxi_calle_2025_jz_sm/archivos/raw/taxi/yellow_tripdata_2025-03.parquet"
+  },
+  {
+    "fuente": "TLC zonas",
+    "url": "https://d37ci6vzurychx.cloudfront.net/misc/taxi_zone_lookup.csv",
+    "archivo": "taxi_zone_lookup.csv",
+    "bytes": 12331,
+    "sha256": "1a99e105092230f8620f301edcca7f80d3080642ff404d28ed957d3fa222c8ed",
+    "ruta_ejecucion": "/Volumes/workspace/u5_2_jorgezo/archivos/raw/taxi_zone_lookup.csv"
+  }
+]

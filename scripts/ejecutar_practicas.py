@@ -27,12 +27,14 @@ PRACTICAS = [
     "U3_1_modelos_ml/notebooks/U4_1_Clustering_Wholesale_Customers.ipynb",
     "U3_1_modelos_ml/notebooks/U4_2_Clustering_Online_Retail_Customers.ipynb",
     "U3_1_modelos_ml/notebooks/U4_3_Plantilla_Clustering_Online_retail.ipynb",
+    "U3_1_modelos_ml/notebooks/U3_3_series_red_neuronal.ipynb",
+    "U3_1_modelos_ml/notebooks/U4_4_correlacion_Pearson.ipynb",
 ]
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--desde", type=int, default=1, help="Número inicial de práctica (1 a 14)")
+    parser.add_argument("--desde", type=int, default=1, help=f"Número inicial de práctica (1 a {len(PRACTICAS)})")
     parser.add_argument("--hasta", type=int, default=len(PRACTICAS), help="Número final inclusive")
     args = parser.parse_args()
     registros = []
