@@ -7,6 +7,13 @@ las actividades identificadas en el material de referencia del curso, excepto lo
 Los reportes PDF resumen los análisis; los notebooks contienen el desarrollo completo y los HTML
 permiten consultarlo sin ejecutar Python.
 
+## Proyecto final del tercer parcial
+
+- [Viajes de taxi y condiciones de calle en Nueva York, 2025](Proyecto_3er_Parcial_Taxi_2025/)
+- [Notebook principal en Databricks](https://dbc-28091010-1e6d.cloud.databricks.com/editor/notebooks/2588760366772683?o=7474648812161876)
+- [Dashboard interactivo en Tableau Cloud](https://10ay.online.tableau.com/#/site/jazunigao-83632bc2c9/views/Taxi_Calle_2025/TaxiycondicionesdecalleNYC2025)
+- [Presentación final en PDF](Proyecto_3er_Parcial_Taxi_2025/docs/Presentacion_proyecto.pdf)
+
 ## Prácticas
 
 | # | Práctica | Notebook con código y resultados | Reporte |

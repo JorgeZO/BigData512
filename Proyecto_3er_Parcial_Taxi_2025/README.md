@@ -3,6 +3,14 @@
 **Jorge Zuñiga y Santiago Martinez**  
 Universidad La Salle Bajío. Tópicos de Big Data, grupo 512, tercer parcial. Nueva York, enero a diciembre de 2025.
 
+## Enlaces de entrega
+
+- [Notebook principal en Databricks](https://dbc-28091010-1e6d.cloud.databricks.com/editor/notebooks/2588760366772683?o=7474648812161876)
+- [Dashboard interactivo en Tableau Cloud](https://10ay.online.tableau.com/#/site/jazunigao-83632bc2c9/views/Taxi_Calle_2025/TaxiycondicionesdecalleNYC2025)
+- [Presentación final en PDF](docs/Presentacion_proyecto.pdf) · [PowerPoint editable](docs/Presentacion_proyecto.pptx)
+
+Databricks y Tableau Cloud requieren acceso al espacio de trabajo y al sitio, respectivamente. También puedes consultar en GitHub el [notebook ejecutado](notebooks/Proyecto_Taxi_Calle_2025.ipynb) y la [versión PDF del dashboard](tableau/Dashboard_Tableau.pdf).
+
 ## Pregunta
 
 ¿Qué variaciones mensuales muestran los viajes de taxi amarillo y las quejas por condiciones de calle en 2025?
